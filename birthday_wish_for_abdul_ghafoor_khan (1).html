@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Abdul Ghafoor Khan!</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Great Vibes & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom Fonts */
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+        .font-body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Warm Celebratory Gradient Background */
+        body {
+            background: linear-gradient(135deg, #fff5f7 0%, #fce7f3 25%, #f3e8ff 60%, #fef3c7 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Floating Balloons Background Animation */
+        .balloon-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .balloon {
+            position: absolute;
+            bottom: -120px;
+            opacity: 0.65;
+            animation: floatUp linear infinite;
+            filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.08));
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-120vh) rotate(20deg);
+                opacity: 0;
+            }
+        }
+
+        /* Subtle Twinkling Sparkles */
+        .sparkle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 2;
+            animation: twinkle ease-in-out infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { transform: scale(0.5); opacity: 0.2; }
+            50% { transform: scale(1.2); opacity: 0.9; }
+        }
+
+        /* Confetti Canvas */
+        #confettiCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 50;
+        }
+
+        /* Glassmorphism Card Style */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.78);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 20px 40px -15px rgba(157, 23, 77, 0.12), 0 0 0 1px rgba(251, 191, 36, 0.18);
+        }
+
+        /* Gold Shimmer Text */
+        .text-gold-gradient {
+            background: linear-gradient(90deg, #b45309, #d97706, #be185d, #7e22ce, #b45309);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmerText 6s linear infinite;
+        }
+
+        @keyframes shimmerText {
+            to { background-position: 200% center; }
+        }
+
+        /* Portrait Ring Pulse */
+        .portrait-ring {
+            background: linear-gradient(135deg, #f59e0b, #ec4899, #9333ea, #fbbf24);
+            background-size: 300% 300%;
+            animation: gradientShift 6s ease infinite;
+        }
+
+        /* Celebrate Button Bubble/Glow Effect */
+        .btn-celebrate {
+            background: linear-gradient(135deg, #ec4899 0%, #9333ea 50%, #f59e0b 100%);
+            background-size: 200% auto;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px -5px rgba(236, 72, 153, 0.45);
+        }
+        .btn-celebrate:hover {
+            background-position: right center;
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 15px 30px -5px rgba(147, 51, 234, 0.5);
+        }
+        .btn-celebrate:active {
+            transform: translateY(1px) scale(0.98);
+        }
+    </style>
+</head>
+<body class="font-body text-slate-800 antialiased relative selection:bg-pink-200 selection:text-pink-900">
+
+    <!-- Full-screen Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Floating Balloons Layer -->
+    <div class="balloon-container" id="balloonContainer" aria-hidden="true"></div>
+
+    <!-- Twinkling Sparkles Layer -->
+    <div id="sparkleContainer" aria-hidden="true"></div>
+
+    <!-- Main Content Wrapper -->
+    <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+        <!-- Top Badge / Header -->
+        <header class="text-center mb-8 sm:mb-12">
+            <!-- Prominent Festive New Year Banner -->
+            <div class="inline-flex flex-wrap items-center justify-center gap-2 sm:gap-3 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-amber-500 via-pink-500 to-purple-600 text-white shadow-lg border border-amber-200/80 mb-5 max-w-full">
+                <span class="text-lg sm:text-xl" aria-hidden="true">🎆</span>
+                <span class="text-xs sm:text-sm md:text-base font-bold tracking-wide">
+                    HAPPY NEW YEAR Abu G! May you live long.
+                </span>
+                <span class="text-lg sm:text-xl" aria-hidden="true">✨</span>
+            </div>
+
+            <div class="block">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-amber-200 shadow-sm mb-4">
+                    <span class="text-lg">🎉</span>
+                    <span class="text-xs sm:text-sm font-semibold tracking-wider uppercase text-pink-700">Special Birthday Celebration</span>
+                    <span class="text-lg">✨</span>
+                </div>
+            </div>
+
+            <h1 class="font-script text-5xl sm:text-6xl md:text-7xl font-normal leading-tight text-gold-gradient drop-shadow-sm mb-3">
+                Happy Birthday, Abdul Ghafoor Khan!
+            </h1>
+
+            <p class="text-base sm:text-lg md:text-xl font-medium text-purple-900/80 max-w-2xl mx-auto">
+                With love and best wishes from <span class="font-bold text-pink-700 underline decoration-amber-400 decoration-2 underline-offset-4">Meer Rauf Khan</span>
+            </p>
+
+            <!-- Action Button: Trigger Confetti -->
+            <div class="mt-6 flex justify-center">
+                <button id="celebrateBtn" type="button" class="btn-celebrate text-white font-semibold text-sm sm:text-base px-7 py-3.5 rounded-full inline-flex items-center gap-2.5 cursor-pointer focus:outline-none focus:ring-4 focus:ring-pink-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5.8 11.3 2 22l10.7-3.79"/>
+                        <path d="M4 3h.01"/>
+                        <path d="M22 8h.01"/>
+                        <path d="M15 2h.01"/>
+                        <path d="M22 20h.01"/>
+                        <path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12v0c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/>
+                        <path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11v0c-.11.7-.72 1.22-1.43 1.22H17"/>
+                        <path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98v0C9.52 4.9 9 5.52 9 6.23V7"/>
+                        <path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/>
+                    </svg>
+                    Celebrate / Burst Confetti!
+                </button>
+            </div>
+        </header>
+
+        <!-- Featured Birthday Girl & Sender Photo Cards Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-6 sm:gap-8 items-stretch mb-10 sm:mb-12">
+
+            <!-- 1. Featured Card: Abdul Ghafoor Khan (Birthday Girl) -->
+            <div class="md:col-span-7 glass-card rounded-3xl p-6 sm:p-8 flex flex-col items-center text-center relative overflow-hidden">
+                <!-- Decorative Corner Ribbon -->
+                <div class="absolute top-4 right-4 bg-gradient-to-r from-amber-400 to-pink-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">
+                    🎂 Birthday Star
+                </div>
+
+                <!-- Circular Portrait Frame -->
+                <div class="portrait-ring p-1.5 rounded-full shadow-xl mb-5 mt-2">
+                    <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-full overflow-hidden bg-pink-50 border-4 border-white relative group">
+                        <img
+                            id="birthdayImg"
+                            src="ae3aaf2b-1cea-425c-aa59-078ca93e833e.webp"
+                            alt="Abdul Ghafoor Khan"
+                            class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                            onerror="handleImageFallback(this, 'Abdul Ghafoor Khan', 'Birthday Girl', '#ec4899', '#9333ea')"
+                        >
+                    </div>
+                </div>
+
+                <h2 class="font-script text-4xl sm:text-5xl text-pink-700 mb-1">Abdul Ghafoor Khan</h2>
+                <p class="text-sm font-semibold uppercase tracking-widest text-amber-600 mb-4">Celebrating You Today</p>
+
+                <!-- Upload Photo Button for Instant Preview -->
+                <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pink-50 hover:bg-pink-100 text-pink-700 border border-pink-200 text-xs sm:text-sm font-medium transition-colors shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                    Upload Photo
+                    <input type="file" accept="image/*" class="hidden" onchange="previewLocalImage(event, 'birthdayImg')">
+                </label>
+            </div>
+
+            <!-- 2. Warm Card: Meer Rauf Khan (From) -->
+            <div class="md:col-span-5 glass-card rounded-3xl p-6 sm:p-8 flex flex-col items-center justify-center text-center relative overflow-hidden">
+                <!-- Decorative Badge -->
+                <div class="inline-flex items-center gap-1.5 bg-purple-100 text-purple-800 text-xs font-bold px-3.5 py-1 rounded-full mb-5">
+                    💌 With Best Wishes From
+                </div>
+
+                <!-- Rounded Portrait Frame -->
+                <div class="p-1.5 rounded-3xl bg-gradient-to-br from-purple-400 via-pink-300 to-amber-300 shadow-lg mb-5">
+                    <div class="w-40 h-40 sm:w-44 sm:h-44 rounded-2xl overflow-hidden bg-purple-50 border-4 border-white relative group">
+                        <img
+                            id="senderImg"
+                            src="rauf.jfif"
+                            alt="Meer Rauf Khan"
+                            class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                            onerror="handleImageFallback(this, 'Meer Rauf Khan', 'With Love', '#7e22ce', '#f59e0b')"
+                        >
+                    </div>
+                </div>
+
+                <h3 class="font-script text-3xl sm:text-4xl text-purple-800 mb-1">Meer Rauf Khan</h3>
+                <p class="text-xs sm:text-sm text-slate-600 mb-4 max-w-xs">Sending warmest smiles, prayers, and endless happiness your way.</p>
+
+                <!-- Upload Photo Button for Instant Preview -->
+                <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200 text-xs sm:text-sm font-medium transition-colors shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                    Upload Photo
+                    <input type="file" accept="image/*" class="hidden" onchange="previewLocalImage(event, 'senderImg')">
+                </label>
+            </div>
+
+        </section>
+
+        <!-- Heartfelt Birthday Message Section -->
+        <section class="glass-card rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden mb-8">
+            <div class="text-4xl mb-4" aria-hidden="true">🎂 ✨ 🎁</div>
+            <h2 class="font-script text-3xl sm:text-4xl text-pink-700 mb-4">A Heartfelt Wish For You</h2>
+            <div class="max-w-2xl mx-auto space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed">
+                <p>
+                    On your special day, may your heart be filled with joy, your home with laughter, and your path with endless blessings and bright opportunities.
+                </p>
+                <p>
+                    Wishing you a year ahead packed with wonderful memories, great health, success in everything you dream of, and moments that make you smile from ear to ear.
+                </p>
+                <p class="font-semibold text-purple-900 pt-2">
+                    Have the most magical birthday, Abdul Ghafoor Khan! 🌟
+                </p>
+                <div class="mt-4 p-4 rounded-2xl bg-gradient-to-r from-amber-50 via-pink-50 to-purple-50 border border-amber-200/70 shadow-sm">
+                    <p class="text-base sm:text-lg font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-600 via-pink-600 to-purple-700">
+                        🎆 HAPPY NEW YEAR Abu G! May you live long. ✨
+                    </p>
+                    <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                        May the coming year bring you endless health, peace, joy, and countless blessings.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-6 pt-5 border-t border-pink-200/70 inline-block px-6">
+                <p class="text-xs uppercase tracking-widest text-slate-500 mb-1">Warmest Regards</p>
+                <p class="font-script text-3xl text-amber-700">Meer Rauf Khan</p>
+            </div>
+        </section>
+
+        <!-- Toast Message Box (For Feedback, No alert()) -->
+        <div id="toastMsg" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-slate-900/90 text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full shadow-xl opacity-0 pointer-events-none transition-all duration-300">
+            Photo updated successfully! ✨
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center text-xs sm:text-sm text-slate-600/90 pb-4">
+            <p>Crafted with 💖 to celebrate <span class="font-semibold text-pink-700">Abdul Ghafoor Khan</span> &bull; Sent by <span class="font-semibold text-purple-800">Meer Rauf Khan</span></p>
+        </footer>
+
+    </main>
+
+    <script>
+        /* =========================================================
+           1. ELEGANT SVG FALLBACK FOR MISSING LOCAL IMAGES
+        ========================================================= */
+        function handleImageFallback(imgElement, name, subtitle, color1, color2) {
+            // Prevent infinite loop if fallback ever failed
+            imgElement.onerror = null;
+
+            // Extract initials cleanly
+            const initials = name
+                .split(' ')
+                .filter(Boolean)
+                .map(part => part[0].toUpperCase())
+                .slice(0, 2)
+                .join('');
+
+            // Create an elegant SVG data URI portrait placeholder
+            const svg = `
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+                    <defs>
+                        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="${color1}" stop-opacity="0.88"/>
+                            <stop offset="100%" stop-color="${color2}" stop-opacity="0.95"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="300" height="300" fill="url(#bgGrad)"/>
+                    <circle cx="150" cy="118" r="52" fill="rgba(255,255,255,0.22)"/>
+                    <text x="150" y="136" font-family="Poppins, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">${initials}</text>
+                    <text x="150" y="210" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle">${name}</text>
+                    <text x="150" y="236" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="400" fill="rgba(255,255,255,0.85)" text-anchor="middle">${subtitle}</text>
+                </svg>
+            `;
+            imgElement.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        /* =========================================================
+           2. INSTANT LOCAL PHOTO PREVIEW (FILE UPLOAD)
+        ========================================================= */
+        function previewLocalImage(event, targetImgId) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                const img = document.getElementById(targetImgId);
+                if (img) {
+                    img.src = e.target.result;
+                    showToast('Photo loaded! Looking great 🎉');
+                    launchConfettiBurst(60);
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toastMsg');
+            if (!toast) return;
+            toast.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-2');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-2');
+            }, 2600);
+        }
+
+        /* =========================================================
+           3. FLOATING BALLOONS & SPARKLES BACKGROUND
+        ========================================================= */
+        function createBackgroundDecor() {
+            const balloonContainer = document.getElementById('balloonContainer');
+            const sparkleContainer = document.getElementById('sparkleContainer');
+
+            const balloonColors = ['#f472b6', '#c084fc', '#fbbf24', '#fb7185', '#f9a8d4', '#fde68a'];
+            const balloonCount = 12;
+
+            for (let i = 0; i < balloonCount; i++) {
+                const balloon = document.createElement('div');
+                balloon.className = 'balloon';
+                const left = Math.random() * 94 + 3;
+                const size = 38 + Math.random() * 28;
+                const duration = 12 + Math.random() * 14;
+                const delay = Math.random() * 10;
+                const color = balloonColors[i % balloonColors.length];
+
+                balloon.style.left = `${left}%`;
+                balloon.style.width = `${size}px`;
+                balloon.style.animationDuration = `${duration}s`;
+                balloon.style.animationDelay = `-${delay}s`;
+
+                balloon.innerHTML = `
+                    <svg viewBox="0 0 60 95" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="30" cy="34" rx="24" ry="30" fill="${color}"/>
+                        <ellipse cx="22" cy="22" rx="6" ry="10" fill="rgba(255,255,255,0.4)" transform="rotate(-18 22 22)"/>
+                        <polygon points="26,63 34,63 30,69" fill="${color}"/>
+                        <path d="M30 69 Q 24 80 30 92" stroke="rgba(100,116,139,0.45)" stroke-width="1.5" fill="none"/>
+                    </svg>
+                `;
+                balloonContainer.appendChild(balloon);
+            }
+
+            // Create subtle twinkling sparkles
+            const sparkleCount = 18;
+            for (let i = 0; i < sparkleCount; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle text-amber-400';
+                sparkle.style.left = `${Math.random() * 96 + 2}%`;
+                sparkle.style.top = `${Math.random() * 92 + 4}%`;
+                sparkle.style.fontSize = `${10 + Math.random() * 14}px`;
+                sparkle.style.animationDuration = `${2 + Math.random() * 3}s`;
+                sparkle.style.animationDelay = `${Math.random() * 3}s`;
+                sparkle.textContent = i % 2 === 0 ? '✦' : '✧';
+                sparkleContainer.appendChild(sparkle);
+            }
+        }
+
+        /* =========================================================
+           4. FESTIVE CANVAS CONFETTI ENGINE
+        ========================================================= */
+        const canvas = document.getElementById('confettiCanvas');
+        const ctx = canvas.getContext('2d');
+        let confettiParticles = [];
+        let animationFrameId = null;
+
+        const confettiColors = [
+            '#ec4899', // Rose Pink
+            '#f59e0b', // Gold
+            '#9333ea', // Purple
+            '#fbbf24', // Warm Yellow
+            '#fb7185', // Coral Pink
+            '#34d399', // Mint Accent
+            '#38bdf8'  // Sky Accent
+        ];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        class ConfettiParticle {
+            constructor(originX, originY, isBurst = false) {
+                this.x = originX !== undefined ? originX : Math.random() * canvas.width;
+                this.y = originY !== undefined ? originY : -20 - Math.random() * canvas.height * 0.4;
+                this.size = 6 + Math.random() * 7;
+                this.color = confettiColors[Math.floor(Math.random() * confettiColors.length)];
+                this.shape = Math.random() > 0.35 ? 'rect' : 'circle';
+                this.rotation = Math.random() * 360;
+                this.rotationSpeed = (Math.random() - 0.5) * 10;
+
+                if (isBurst) {
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = 4 + Math.random() * 10;
+                    this.vx = Math.cos(angle) * speed;
+                    this.vy = Math.sin(angle) * speed - 4;
+                    this.gravity = 0.2;
+                } else {
+                    this.vx = (Math.random() - 0.5) * 2.5;
+                    this.vy = 2 + Math.random() * 3.5;
+                    this.gravity = 0.03;
+                }
+
+                this.opacity = 1;
+                this.decay = isBurst ? 0.008 + Math.random() * 0.006 : 0.002;
+                this.wobble = Math.random() * 10;
+            }
+
+            update() {
+                this.wobble += 0.08;
+                this.x += this.vx + Math.sin(this.wobble) * 0.6;
+                this.y += this.vy;
+                this.vy += this.gravity;
+                this.rotation += this.rotationSpeed;
+
+                if (this.y > canvas.height * 0.75) {
+                    this.opacity -= this.decay;
+                }
+            }
+
+            draw() {
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, this.opacity);
+                ctx.translate(this.x, this.y);
+                ctx.rotate((this.rotation * Math.PI) / 180);
+                ctx.fillStyle = this.color;
+
+                if (this.shape === 'rect') {
+                    ctx.fillRect(-this.size / 2, -this.size / 4, this.size, this.size * 0.55);
+                } else {
+                    ctx.beginPath();
+                    ctx.arc(0, 0, this.size / 2.2, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+        }
+
+        // Launch gentle confetti rain from the top
+        function launchConfettiRain(count = 110) {
+            for (let i = 0; i < count; i++) {
+                confettiParticles.push(new ConfettiParticle());
+            }
+        }
+
+        // Launch celebratory burst from center/sides
+        function launchConfettiBurst(count = 100) {
+            const centerX = canvas.width / 2;
+            const centerY = canvas.height * 0.35;
+            for (let i = 0; i < count; i++) {
+                confettiParticles.push(new ConfettiParticle(centerX, centerY, true));
+            }
+        }
+
+        function animateConfetti() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            for (let i = confettiParticles.length - 1; i >= 0; i--) {
+                const p = confettiParticles[i];
+                p.update();
+                p.draw();
+
+                if (p.opacity <= 0 || p.y > canvas.height + 40) {
+                    confettiParticles.splice(i, 1);
+                }
+            }
+
+            animationFrameId = requestAnimationFrame(animateConfetti);
+        }
+
+        /* =========================================================
+           5. INITIALIZE ON WINDOW LOAD
+        ========================================================= */
+        window.addEventListener('resize', resizeCanvas);
+
+        window.onload = function () {
+            resizeCanvas();
+            createBackgroundDecor();
+            launchConfettiRain(130);
+            animateConfetti();
+
+            // Button click listener for extra bursts
+            const celebrateBtn = document.getElementById('celebrateBtn');
+            celebrateBtn.addEventListener('click', function () {
+                launchConfettiBurst(110);
+                launchConfettiRain(50);
+            });
+        };
+    </script>
+</body>
+</html>
